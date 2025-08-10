@@ -12,7 +12,7 @@ This guide shows you how to deploy your Instagram clone to Netlify.
 
 2. **Build Settings**
    - Build command: `npm run build`
-   - Publish directory: `dist`
+   - Publish directory: `dist/public`
    - Node version: `18` or higher
 
 3. **Deploy**
