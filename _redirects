@@ -1,0 +1,9 @@
+# API redirects to Netlify Functions
+/api/posts              /.netlify/functions/posts              200
+/api/stories            /.netlify/functions/stories            200  
+/api/users/*            /.netlify/functions/users              200
+/api/posts/*/like       /.netlify/functions/post-likes         200
+/api/posts/*/comments   /.netlify/functions/post-comments      200
+
+# SPA fallback
+/*    /index.html   200

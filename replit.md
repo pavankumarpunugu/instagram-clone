@@ -7,6 +7,7 @@ This is a full-stack Instagram clone built with modern web technologies. The app
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
+Deployment preference: Netlify deployment setup completed.
 
 ## System Architecture
 
@@ -49,6 +50,22 @@ The database schema supports core Instagram features:
 - **Package Management**: npm with lockfile for consistent dependencies
 - **TypeScript Configuration**: Strict type checking with path mapping for clean imports
 - **Development Server**: Hot module replacement and error overlay for development experience
+
+### Deployment Architecture
+The application is configured for deployment to Netlify with the following setup:
+
+- **Frontend**: Static build deployed to Netlify's CDN
+- **Backend**: Converted to Netlify Functions (serverless architecture)
+- **Storage**: In-memory storage suitable for demo/development (production would use external database)
+- **Configuration**: netlify.toml, _redirects, and _headers files for proper routing and security
+- **API Endpoints**: All Express routes converted to individual Netlify Functions with CORS support
+
+Deployment files:
+- `netlify/functions/`: Serverless functions replacing Express routes
+- `netlify.toml`: Build and redirect configuration
+- `DEPLOY.md`: Complete deployment instructions
+- `_headers`: Security and CORS headers
+- `_redirects`: SPA routing and API endpoint redirects
 
 ## External Dependencies
 
